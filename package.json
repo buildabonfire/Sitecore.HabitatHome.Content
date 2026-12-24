@@ -4,7 +4,7 @@
   "description": "Sitecore Habitat Node Dependencies",
   "main": "gulpfile.js",
   "dependencies": {
-    "gulp": "^3.9.0",
+    "gulp": "^5.0.1",
     "xml2js": "^0.4.16",
     "async": "^1.5.2",
     "run-sequence": "^1.1.4",
